@@ -30,8 +30,9 @@ The full research program, scope and exit criteria are in [`PROGRAM.md`](PROGRAM
 - **Phase 1 (investigation) is complete:** every exit criterion in [`PROGRAM.md`](PROGRAM.md)
   §13 is met.
 - **Phase 2 (explanation and exhibition, [`PHASE2.md`](PHASE2.md)):** the site is live and the
-  exhibition is printed. Eleven designs are printed, thirteen prints in all, since some designs
-  were printed at two sizes. A twelfth design, the hexagonal pyramid, is planned.
+  exhibition is printed. Twelve designs are printed, fourteen prints in all, since some designs
+  were printed at two sizes. The photo shows the first thirteen; the hexagonal pyramid came
+  after it.
 
 Current findings ([decision 0005](docs/decisions/0005-phase1-recipe-selection.md),
 [narrative draft](docs/research/narrative.md)):

@@ -16,6 +16,6 @@ edit by hand: change the catalog and regenerate.
 | Triakis Tetrahedron (R2) | new | listed | yes | yes/yes | exported | yes/yes | 80 mm | 80 mm | [link](https://www.printables.com/model/1868361-triakis-tetrahedron) | done |
 | Irregular Solid (R2) | new | listed | yes | yes/yes | exported | yes/yes | 80 mm | 80 mm | [link](https://www.printables.com/model/1873990-irregular-polyhedron-ornament-double-spike) | done |
 | Irregular Solid, Separated (R2) | new | listed | yes | yes/yes | exported | yes/yes | 80 mm | 80 mm | [link](https://www.printables.com/model/1870554-irregular-polyhedron-ornament) | done |
-| Hexagonal Pyramid (R2) | new | exported | yes | yes/yes | exported | yes/yes | 80 mm | – | – | print at 80 mm |
+| Hexagonal Pyramid (R2) | new | listed | yes | yes/yes | exported | yes/yes | 80 mm | 80 mm | [link](https://www.printables.com/model/1881258-hexagonal-pyramid) | done |
 
-1 of 12 pieces have an open action.
+0 of 12 pieces have an open action.

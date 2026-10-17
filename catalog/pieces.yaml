@@ -221,4 +221,7 @@ pieces:
   cut: {normal: [1, 0, 0], approved: true, note: "P002 proposal #1, approved by owner 2026-10-11 (identical halves)"}
   planned_size_mm: 80
   size_note: "80 mm hanging ornament (owner, 2026-10-11): few features, like the triakis tetrahedron."
-  notes: "Digital only unless it screens well. The case where R1 (degree 7) is cheaper than R2 (8)."
+  printed:
+    - {size_mm: 80, date: null, material: PLA, notes: "hanging ornament; settings on the printing page; no supports"}
+  notes: "The case where R1 (degree 7) is cheaper than R2 (8). Self-dual: the polar dual is the same pyramid, inverted."
+  printables_url: https://www.printables.com/model/1881258-hexagonal-pyramid

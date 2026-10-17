@@ -72,11 +72,11 @@ A third irregular solid was added for printing. Results fall into three groups.
 
 ## Printing
 
-What the prints showed, as of 2026-10-11: eleven designs are printed, all on the settings of the
+What the prints showed, as of 2026-10-17: twelve designs are printed, all on the settings of the
 [printing page](../printing.md), and none needed supports.
 
 - **The printability reference was conservative for these prints.** It is the smallest feature
-  gaps among four pieces printed at 130 mm before this project, scaled linearly to 80 mm. Nine
+  gaps among four pieces printed at 130 mm before this project, scaled linearly to 80 mm. Ten
   pieces have since printed well at 80 mm. Two of them, the R4ve rhombicuboctahedron and the
   separated irregular solid, have spike-to-spike gaps of about 11 mm, below the reference's
   16.7 mm ([P001](experiments.md#for-printing-p001-and-p002)). On the mixed irregular solid the

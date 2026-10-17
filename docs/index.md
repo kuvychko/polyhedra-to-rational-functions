@@ -37,6 +37,6 @@ New to complex numbers? **[Start here](research/primer.md)**: a gentle introduct
 Riemann sphere, stereographic projection and the reliefs, with figures you can turn and drag.
 
 !!! info "Status"
-    The research (Phase 1) is complete, and the exhibition is printed: eleven designs, each with
+    The research (Phase 1) is complete, and the exhibition is printed: twelve designs, each with
     print files linked from its page and gathered in one
     [Printables collection](https://www.printables.com/@Igor_2829688/collections/3812430).
