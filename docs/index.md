@@ -25,6 +25,12 @@ become pits**. On screen, the color is the function's phase:
 
 </div>
 
+<figure markdown>
+![Pale blue, white and pink spiky and pillowy prints hanging on a Christmas tree among glass balls and colored lights](assets/photos/christmas-tree.jpg){ width="70%" }
+<figcaption markdown>The ornament versions on a Christmas tree, on
+[monofilament loops](printing.md#hanging-ornaments).</figcaption>
+</figure>
+
 ## Two ways in
 
 **[The objects](objects/index.md).** Start with the things themselves: what each one is, how it

@@ -88,3 +88,9 @@ set goes on the home page. So:
 
 PROGRAM.md's photograph items (§4's regression reference, the home page's strong photograph) are
 met by the group photo.
+
+## Amendment (2026-12-22): a second group photo, of the ornaments in use
+
+The site also shows one photograph of the ornament versions hanging on a Christmas tree, on the
+home page and in the printing page's section on hanging ornaments. It shows what the thread hole is
+for, which the renders cannot. Photographs of individual prints still go only on Printables.

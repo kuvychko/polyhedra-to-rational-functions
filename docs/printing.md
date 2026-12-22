@@ -38,6 +38,11 @@ Every object also comes as a **hanging ornament**: cut halves with a 1.5 mm thre
 through one spike. Pass a thread through, tie a loop, and it hangs on a tree. Monofilament
 (fishing line) makes a good loop at this hole size.
 
+<figure markdown>
+![Pale blue, white and pink spiky and pillowy prints hanging on a Christmas tree among glass balls and colored lights](assets/photos/christmas-tree.jpg){ width="70%" }
+<figcaption>Printed ornaments on a tree, each on a monofilament loop.</figcaption>
+</figure>
+
 - **Which spike:** the most prominent one the cut plane splits lengthwise, so the hole runs
   through both halves and lines up when they are glued. Where no spike lies in the plane, as on
   the irregular objects, the hole goes through the most prominent spike near the plane, entirely
